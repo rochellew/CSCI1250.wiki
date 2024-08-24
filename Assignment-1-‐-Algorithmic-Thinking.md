@@ -94,3 +94,6 @@ Perform action based on Tobasco's state:
 - Add your pseudocode to a text file called ```last_first_assignment1.txt```, replacing ```last``` and ```first``` with your last and first name, respectively.
 - Submit your ```.txt``` file to the D2L drop box by the specified due date.
 - Be creative and think about how the Tobasco should react in various game situations!
+
+# Conclusion
+Thank you for attempting this first assignment! Tabasco has to go back to bask in the conflagrant and iniquitous vibes of the Inferno, but he'll be back! 😈 
