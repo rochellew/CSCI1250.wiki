@@ -19,19 +19,19 @@ Tabasco will have to make decisions based on the player's actions and the enviro
 
 ### Instructions
 
-1. **Scenario Setup**:
+#### 1. **Scenario Setup**:
 - Tabasco is a mischievous imp in a medieval fantasy game, and can perform the following actions:
     - **Follow the player** if the player is nearby.
     - **Attack the player** if the player is within attack range.
     - **Flee** if Tobasco’s health is below a certain threshold.
     - **Idle** if the player is not nearby or Tobasco is not in danger.
 
-2. **Behavior Script Requirements**:
+#### 2. **Behavior Script Requirements**:
 - Tabasco should check their environment to determine what action to take.
 - Use pseudocode to outline the logic of the Tobasco’s decision-making process.
 - Include conditional statements to handle different scenarios.
 
-3. **Pseudocode Example**:
+#### 3. **Pseudocode Example**:
 - Here’s a basic structure to get you started:
    
 ```plaintext
@@ -63,13 +63,13 @@ While game is running:
             Tobasco does nothing
 ```
 
-4. **Your Task**:
+#### 4. **Your Task**:
 - Create your own pseudocode script for Tobasco's behavior. Feel free to use the previous example as a starting point, but add more complexity, such as checking Tobasco's inventory for weapons, detecting multiple players, or interacting with objects in the environment.
 - Make sure to comment your pseudocode to explain what each section does.
 
 ℹ️ You can signify that a line of pseudocode is a comment by appending it with a ```#``` symbol or a ```//``` symbol.
 
-5. **Submission**:
+#### 5. **Submission**:
 - Add your pseudocode to a text file called ```last_first_assignment1.txt```, replacing ```last``` and ```first``` with your last and first name, respectively.
 - Submit your ```.txt``` file to the D2L drop box by the specified due date.
 - Be creative and think about how the Tobasco should react in various game situations!
