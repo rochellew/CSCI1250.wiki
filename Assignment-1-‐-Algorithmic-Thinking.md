@@ -7,7 +7,7 @@ Welcome to CSCI 1250! This wiki format will be the format for many of your assig
 In your first assignment, you'll be designing a simple behavior script for a Non-Player Character (NPC) in a video game. They're an evil little imp named Tabasco.
 
 <p align = "center">
-<img src="https://github.com/user-attachments/assets/ddfc036d-8942-46d8-83e1-9fbba37a78c8" width = 100>
+<img src="https://github.com/user-attachments/assets/ddfc036d-8942-46d8-83e1-9fbba37a78c8" width = 100 alt="NPC art by William H. Rochelle">
 </p>
 
 Tabasco will have to make decisions based on the player's actions and the environment, such as following the player, attacking, or fleeing when health is low.
