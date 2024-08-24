@@ -101,9 +101,9 @@ Perform action based on Tabasco's state:
 | Diamond       | Decision     | A diamond indicates a decision or condition                     |
 
 #### 5. **Submission**:
-- Add your pseudocode to a text file called ```last_first_assignment1_pseudocode.txt```, replacing ```last``` and ```first``` with your last and first name, respectively.
+- Add your pseudocode to a ```.txt``` file called ```last_first_assignment1_pseudocode.txt```, replacing ```last``` and ```first``` with your last and first name, respectively.
 - Export your flowchart as a ```PNG``` file called ```last_first_assignment1_flowchart.png```, replacing ```last``` and ```first``` with your last and first name, respectively.
-- Submit your ```.txt``` file to the D2L drop box by the specified due date.
+- Submit your ```.txt``` file and ```.png``` file to the D2L drop box by the specified due date.
 - Be creative and think about how the Tabasco should react in various game situations!
 
 # Conclusion
