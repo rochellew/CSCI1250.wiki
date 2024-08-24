@@ -71,7 +71,7 @@ While game is running:
 
 ℹ️ You can signify that a line of pseudocode is a comment by appending it with a ```#``` symbol or a ```//``` symbol.
 
-- Choose one of your sections and create a flowchart that corresponds to the pseudocode. An example follows.
+- Choose **one** of your sections and create a flowchart (may use [Diagrams.net](diagrams.net) to do this) that corresponds to the pseudocode. An example follows.
 
 ```plaintext
 Perform action based on Tabasco's state:
@@ -90,8 +90,19 @@ Perform action based on Tabasco's state:
 <img src="https://github.com/user-attachments/assets/642ad797-2012-4482-8147-4fa51ef918b0">
 </p>
 
+ℹ️ Remember the flowchart symbols (listed below) have specific meaning in the logic of the algorithm.
+
+| Symbol        | Name         | Function                                                        |
+| ------------- | ------------ | --------------------------------------------------------------- |
+| Oval          | Start/end    | An oval represents the start or end point of the logic          |
+| Arrow         | Next         | An arrow is a connector that shows relationships between shapes |
+| Parallelogram | Input/output |  A parallelogram represents input or output                     |
+| Rectangle     | Process      | A rectangle represents a process or action                      |
+| Diamond       | Decision     | A diamond indicates a decision or condition                     |
+
 #### 5. **Submission**:
-- Add your pseudocode to a text file called ```last_first_assignment1.txt```, replacing ```last``` and ```first``` with your last and first name, respectively.
+- Add your pseudocode to a text file called ```last_first_assignment1_pseudocode.txt```, replacing ```last``` and ```first``` with your last and first name, respectively.
+- Export your flowchart as a ```PNG``` file called ```last_first_assignment1_flowchart.png```, replacing ```last``` and ```first``` with your last and first name, respectively.
 - Submit your ```.txt``` file to the D2L drop box by the specified due date.
 - Be creative and think about how the Tabasco should react in various game situations!
 
