@@ -1,7 +1,7 @@
 # Greetings
 Welcome to CSCI 1250! This wiki format will be the format for many of your assignments in this course. Follow the instructions carefully, and make sure to review the Submission section at the end. Good luck :) 
 
-## Assignment: Creating an Tobasco Behavior Script
+## Assignment: Creating an NPC Behavior Script
 
 ### Overview
 In your first assignment, you'll be designing a simple behavior script for a Non-Player Character (NPC) in a video game. They're an evil little imp named Tabasco.
