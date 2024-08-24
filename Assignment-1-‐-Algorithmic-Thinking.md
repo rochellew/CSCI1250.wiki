@@ -65,11 +65,30 @@ While game is running:
             Tobasco does nothing
 ```
 
-#### 4. **Your Task**:
+#### 4. **Your Tasks**:
 - Create your own pseudocode script for Tobasco's behavior. Feel free to use the previous example as a starting point, but add more complexity, such as checking Tobasco's inventory for weapons, detecting multiple players, or interacting with objects in the environment.
 - Make sure to comment your pseudocode to explain what each section does.
 
 ℹ️ You can signify that a line of pseudocode is a comment by appending it with a ```#``` symbol or a ```//``` symbol.
+
+- Choose one of your sections and create a flowchart that corresponds to the pseudocode. An example follows.
+
+```plaintext
+Perform action based on Tobasco's state:
+    If state is "Follow Player":
+        Move Tobasco towards player
+    Else If state is "Attack Player":
+        Reduce player health
+    Else If state is "Flee":
+        Move Tobasco away from player
+    Else If state is "Idle":
+            Tobasco does nothing
+```
+ℹ️ The above pseudocode can be mapped to the following flowchart.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/ed56056c-cc76-4f24-8d5e-a70da1d0b895">
+</p>
 
 #### 5. **Submission**:
 - Add your pseudocode to a text file called ```last_first_assignment1.txt```, replacing ```last``` and ```first``` with your last and first name, respectively.
