@@ -7,6 +7,10 @@ In our second assignment, you will be responsible for creating a text-based adve
 * Familiarize yourself with Python's top-to-bottom, interpreted execution
 * Be creative, and tell your own story
 
+<p align = "center">
+<img src = "https://github.com/user-attachments/assets/668b65f2-ce1b-44d4-9389-68f6f21fa1ae" width = 500>
+</p>
+
 
 ## Instructions
 
