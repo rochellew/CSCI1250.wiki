@@ -7,6 +7,7 @@ In our second assignment, you will be responsible for creating a text-based adve
 * Familiarize yourself with Python's top-to-bottom, interpreted execution
 * Be creative, and tell your own story
 
+
 ## Instructions
 
 ### 1. Game Setup
