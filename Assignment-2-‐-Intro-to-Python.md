@@ -38,5 +38,6 @@ Be creative, and make your stories unique. The goal here is to get you familiar 
 Create a ```python``` file that tells your story called ```Last_First_Assignment2.py```, replacing ```Last``` and ```First``` with your last and first name, respectively. Submit the file to D2L by the specified due date.
 
 <p align="center">
+<img src="https://github.com/user-attachments/assets/051beb66-f53b-482c-b096-c2d33cf9ec5b" width = 100>
 <em>May the force be with you!</em>
 </p>
