@@ -23,7 +23,7 @@ Demonstrate each of the following functionalities with at least one statement _*
 * Demonstrate the use of slicing a string into substrings
 * Demonstrate the use of an ```f-string```
 
-Each of these functionalities should display the procedure clearly to the terminal via print() statements. Make sure you are adhering to the ```PEP-8``` coding standards (e.g., ```snake_case``` naming convention, proper spacing, proper indentation. **Additionally, make sure your file name adheres to the instructions**. 
+Each of these functionalities should display the procedure clearly to the terminal via print() statements. Make sure you are adhering to the ```PEP-8``` coding standards (e.g., ```snake_case``` naming convention, proper spacing, proper indentation, and **logical variable names**). **Additionally, make sure your file name adheres to the instructions**. 
 
 # Submission
 
