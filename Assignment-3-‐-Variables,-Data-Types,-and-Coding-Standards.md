@@ -2,7 +2,9 @@
 
 Create a file called ```Last_First_Assignment_3.py```, replacing ```Last``` and ```First``` with your last and first name, respectively. 
 
-In this file, write a program that contains the following functionalities.
+In this file, write a program that contains the following functionalities. 
+
+ℹ️ _Bonus_: Research how to receive user input for the values of your variables rather than hardcoding literals for a bonus opportunity. 
 
 ## Math on Numeric Data
 
