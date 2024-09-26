@@ -13,7 +13,7 @@ A particular steam locomotive consumes 1 ton of coal per every twelve miles and 
 
 👀 _Hint: Use the third argument in the `range` function found in the loop header to set up the 5-mile increments._
 
-## Program 3: Temperature Converter
+## Program 3: Temperature Converter 🌡️🔥❄️ 
 Write a program (called temperature_table.py) that displays a table of the Celsius temperatures from -50 -- 50 degrees, their Fahrenheit equivalents, and their Kelvin equivalents. Use string formatting (`f-string`) to make the output as neat and tabular as you can. **You must use a loop to generate these values**.
 
 The following table contains the conversion formula for Celsius to Fahrenheit and Kelvin.
@@ -40,4 +40,18 @@ I used [this tool](https://oercommons.s3.amazonaws.com/media/courseware/relatedr
 <img src="https://github.com/user-attachments/assets/9408154c-5dcf-43b7-be64-1a3f01b0c1ff">
 </p>
 
-Write a program (called _constellation.py_). **In a multi-line comment, write out each of the coordinates you will need to use.** 
+Write a program (called _constellation.py_). **In a multi-line comment, write out each of the coordinates you will need to use.** In this program, use the `turtle` module to plot out the constellation, drawing the stars with the `dot` method, and the lines with the `goto` method. The screenshot below shows the output I generated for my constellation (Scorpio). Remember to consult the Python docs for the `turtle` documentation if needed.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f6c822b2-d97f-40df-9d94-fada71ae8c24">
+</p>
+
+👀 _Hint: You may need to scale your coordinates to fit the `turtle` window better. Remember `penup` and `pendown` will allow you to show/hide the lines as the `turtle` moves as needed. Your drawing may not be 100% accurate to the constellation, but try your best!_
+
+# Submission
+Submit the following Python files to the DropBox on D2L by the specified due date.
+* _bone_collector.py_
+* _steam_train.py_
+* _temperature_table.py_
+* _constellation.py_
+
