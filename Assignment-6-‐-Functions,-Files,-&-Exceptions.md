@@ -1,5 +1,5 @@
 # Slider Puzzle Game
-In this assignment, you have been given starter code (`slider_puzzle.py` located on D2L) that you will need to modify according to the instructions below. You will be adding in functionality to save and load game data for a user playing the game. 
+In this assignment, you have been given starter code (`slider_puzzle.py` located [here](https://github.com/rochellew/CSCI1250/blob/main/slider_puzzle.py) in the code of this repository) that you will need to modify according to the instructions below. You will be adding in functionality to save and load game data for a user playing the game. 
 
 Familiarize yourself with the game and its code prior to modifying it. The arrow keys (up, down, left, and right) will move the tiles into the blank tile slot. The goal of this slider puzzle is to place the tiles in the order shown below.
 
