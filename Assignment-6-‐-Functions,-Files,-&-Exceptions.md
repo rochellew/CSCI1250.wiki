@@ -1,11 +1,19 @@
-# Slider Puzzle Game
+# Slider Puzzle Game Overview
 In this assignment, you have been given starter code (`slider_puzzle.py` located [here](https://github.com/rochellew/CSCI1250/blob/main/slider_puzzle.py) in the code of this repository) that you will need to modify according to the instructions below. You will be adding in functionality to save and load game data for a user playing the game. 
 
+# Part 1: Code Exploration
 Familiarize yourself with the game and its code prior to modifying it. The arrow keys (up, down, left, and right) will move the tiles into the blank tile slot. The goal of this slider puzzle is to place the tiles in the order shown below.
 
 <p align = "center">
 <img src="https://github.com/user-attachments/assets/24af08cd-c0ec-458a-a8bb-fef49976eee2">
 </p>
+
+* Explore the code, and provide a brief writeup of what each of the functions do. 
+    * Include things like the function parameters, what they return, and how they work.
+* Do this to the best of your ability, but make sure to be thorough.
+    * E.g., The `is_solved` function returns `flat_puzzle == correct`. What does this mean in the context of the slider puzzle game?
+
+# Part 2: Code Modification
 
 ℹ️ Remember that, unless otherwise specified, Python will look in the working directory/folder for files by default. So, if you do not provide an absolute file path, the application will assume that your save file is located in **the same folder** as your code.
 
@@ -75,7 +83,8 @@ Now that the functions have been created, we will add their capabilities to the 
 ## Play the Game! (You have to win 😝)
 Play the slider puzzle game, and achieve a win. Once you do so, take a screenshot of the `PyGame` application. **Make sure you include the title bar of the window**.
 
-## Submission
+# Submission
 Submit the following items to D2L by the specified due date.
+* Your writeup about the functionality of the `slider_puzzle.py` code.
 * `slider_puzzle.py` Python program
 * Screenshot of your victory screen (again **make sure** you capture the entire application when you take the screenshot, **including the title bar**).
