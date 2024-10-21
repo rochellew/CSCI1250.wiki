@@ -36,7 +36,7 @@ Welcome to the second half of CSCI 1250! Computer Ethics is listed as a learning
 
 ### Group 6: **Open Source vs. Proprietary Software**
 **Assignment**: Develop a simple open-source project.
-- **Task**: Have the group build a small, open-source tool (e.g., a basic calculator or to-do list manager) and publish the code on a platform like GitHub. Include a license (e.g., MIT License) and write clear documentation for future contributors.
+- **Task**: Build a small, open-source tool (e.g., a basic calculator or to-do list manager) and publish the code on a platform like GitHub. Include a license (e.g., MIT License) and write clear documentation for future contributors.
 - **Ethical Focus**: Discuss the ethical considerations of open-source software, including its benefits and challenges. The group should reflect on issues like software ownership, contribution rights, and how open-source projects can affect the broader tech community.
 
 ---
