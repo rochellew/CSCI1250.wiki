@@ -3,7 +3,7 @@ This assignment will test your abilities related to classes & objects in C#, alo
 ## The `Student` Class
 
 Use the following UML Class Diagram to create the `Student` class in C#.
-<p align="center"><img style="width:40px" src="https://github.com/user-attachments/assets/d469d8e5-2bd9-47d2-bdfc-27672ce2e75b"></p>
+<p align="center"><img style="width:40px" src="https://github.com/user-attachments/assets/d34513a5-ae97-4545-a7b7-2c9ac9dee8b6"></p>
 
 
 ### Fields & Properties
