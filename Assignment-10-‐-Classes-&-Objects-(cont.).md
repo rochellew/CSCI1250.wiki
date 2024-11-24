@@ -59,5 +59,7 @@ In your driver class (`program.cs` by default), write a program that does the fo
 * Delete the `.bin` and `.obj` folders from your project folder and create a zip file of the project.
     * `.zip` or `.7z` are both fine.
 * MAKE SURE that your `.csproj`, `.sln`, and `.cs` files are all present.
+
 ⚠️ **I would highly recommend that you zip your work and, prior to submitting it, unzip it and make sure that it all runs okay.** ⚠️  
+
 * Submit your zip file along with a `.png` screenshot of your program's output to the DropBox on D2L by the specified due date.
