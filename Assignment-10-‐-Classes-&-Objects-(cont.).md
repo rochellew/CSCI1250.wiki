@@ -1,7 +1,10 @@
+# Introduction
+This assignment will test your abilities related to classes & objects in C#, along with the new topics of `static`, backing fields, properties, memory allocation, and UML.
+## The `Student` Class
+
 Use the following UML Class Diagram to create the `Student` class in C#.
 <p align="center"><img style="width:40px" src="https://github.com/user-attachments/assets/d469d8e5-2bd9-47d2-bdfc-27672ce2e75b"></p>
 
-## The `Student` Class
 
 ### Fields & Properties
 * Create a `private` backing field for each of the non-static private members.
